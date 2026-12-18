@@ -5,7 +5,7 @@ const int MAX = 50;
 int id[MAX];
 int age[MAX];
 char ward[MAX];
-int count = 0;
+int counter = 0;
 
 void addPatient();
 void viewPatients();
@@ -30,7 +30,37 @@ int main() {
     return 0;
 }
 
-void addPatient() { cout << "TODO\n"; }
+void addPatient() 
+{ 
+    int idno;
+    if (counter >= MAX)
+    {
+        cout << "The list is full \n";
+        return;
+    }
+    cout << "ID number: ";
+    cin >> idno;
+    for (int i = 0; i<= counter-1;i++)
+    {
+        if (idno == id[i])
+        {
+            cout << "ID already exists \n";
+            return;
+        }    
+    }
+    id[counter] = idno;
+
+    do
+    {
+        cout << "Age: ";
+        cin >> age[counter]; 
+    } while (age[counter] < 0 || age[counter] > 120);
+
+    cout << "ward letter: ";
+    cin >> ward[counter];
+
+    counter++;
+}
 void viewPatients() { cout << "TODO\n"; }
 void searchPatient() { cout << "TODO\n"; }
 void deletePatient() { cout << "TODO\n"; }
