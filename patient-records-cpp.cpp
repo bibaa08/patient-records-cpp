@@ -61,6 +61,20 @@ void addPatient()
 
     counter++;
 }
-void viewPatients() { cout << "TODO\n"; }
+void viewPatients() 
+{
+    if (counter == 0)
+    {
+        cout << "No patients yet \n";
+        return;
+    }
+    else
+    {
+        for (int i = 0; i < counter; i++)
+        {
+            cout << "ID: " << id[i] << "\t Age: " << age[i] << "\t Ward: " << ward[i] << "\n";
+        }
+    }
+}
 void searchPatient() { cout << "TODO\n"; }
 void deletePatient() { cout << "TODO\n"; }
