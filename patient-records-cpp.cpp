@@ -60,6 +60,7 @@ void addPatient()
     cin >> ward[counter];
 
     counter++;
+    return;
 }
 void viewPatients() 
 {
@@ -75,6 +76,22 @@ void viewPatients()
             cout << "ID: " << id[i] << "\t Age: " << age[i] << "\t Ward: " << ward[i] << "\n";
         }
     }
+    return;
 }
-void searchPatient() { cout << "TODO\n"; }
+void searchPatient()
+{ 
+    int idno;
+    cout << "ID? ";
+    cin >> idno;
+    for (int i=0; i<counter;i++)
+        {
+            if(idno == id[i])
+            {
+                cout << "Patient's Age: " << age[i] << "\nPatient's Ward: " << ward[i] << "\n";
+                return;
+            }
+        }
+    cout << "Patient not found. \n";
+    return;
+}
 void deletePatient() { cout << "TODO\n"; }
