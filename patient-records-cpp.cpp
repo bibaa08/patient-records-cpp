@@ -94,4 +94,37 @@ void searchPatient()
     cout << "Patient not found. \n";
     return;
 }
-void deletePatient() { cout << "TODO\n"; }
+void deletePatient() 
+{ 
+    int idno, index=0;
+    bool found = false;
+    cout << "ID? ";
+    cin >> idno;
+
+    for (index; index < counter;index++)
+    {
+        if (idno == id[index])
+        {
+            found = true;
+            break;
+        }
+    }
+    if (found == false)
+    {
+        cout << "Patient not found. \n";
+        return;
+    }
+
+    for (int i = index + 1; i < counter;i++)
+    {
+        id[i - 1] = id[i];
+        age[i - 1] = age[i];
+        ward[i - 1] = ward[i];
+    }
+    
+    id[counter-1] = 0;
+    age[counter-1] = 0;
+    ward[counter-1] = 0;
+    counter--;
+    return;
+}

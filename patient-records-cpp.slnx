@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="patient-records-cpp.vcxproj" />
+  <Project Path="patient-records-cpp.vcxproj" Id="31acd179-9db9-4f64-80bd-0508082d4bea" />
 </Solution>
